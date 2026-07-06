@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Attendance Records</title>
+</head>
+
+<body>
+
+<h1>Attendance Records</h1>
+
+<table border="1">
+
+<tr>
+    <th>Name</th>
+    <th>Date</th>
+    <th>Time</th>
+</tr>
+
+{% for row in attendance %}
+
+<tr>
+    <td>{{ row[0] }}</td>
+    <td>{{ row[1] }}</td>
+    <td>{{ row[2] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">
+    <button>Back to Home</button>
+</a>
+
+</body>
+
+</html>
