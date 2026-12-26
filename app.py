@@ -85,3 +85,5 @@ def attendance():
 # Run Flask
 if __name__ == "__main__":
     app.run(debug=True)
+
+# Practicing Git commits for Gsoc 2027
